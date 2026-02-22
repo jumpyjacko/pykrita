@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=brush_size_docker
+X-Python-2-Compatible=true
+Name=Brush Size Docker
+Comment=A Python-based docker for quickly changing brush size.
